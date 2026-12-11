@@ -1,27 +1,29 @@
-[![stars](https://img.shields.io/github/stars/docker/cagent)](https://github.com/docker/cagent)
+[![stars](https://img.shields.io/github/stars/docker/docker-agent)](https://github.com/docker/docker-agent)
 [![Discord](https://img.shields.io/discord/1020180904129335379)](https://discord.gg/QEkCXAXYSe)
 [![Twitter](https://img.shields.io/twitter/follow/collabnix?style=social)](https://twitter.com/collabnix)
 
-# Awesome Docker cagent [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Docker Agent [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of Docker cagent resources - blogs, tutorials, videos, and sample projects, organized by integration category. This is a community effort to help people discover the best resources for Docker cagent in 2026 and beyond.
+A curated list of Docker Agent (formerly cagent) resources - blogs, tutorials, videos, and sample projects, organized by integration category. This is a community effort to help people discover the best resources for Docker Agent in 2026 and beyond.
 
-## What’s cagent?
+## What’s Docker Agent?
 
-Docker cagent is an open-source, multi-agent runtime designed to simplify the development and deployment of autonomous AI systems.
+> **cagent is now Docker Agent.** The project moved to [docker/docker-agent](https://github.com/docker/docker-agent) and the CLI is now `docker agent` (a Docker CLI plugin, pre-installed with Docker Desktop 4.63+). Resources published before the rename still say “cagent”: their titles are kept as published.
+
+Docker Agent is an open-source, multi-agent runtime designed to simplify the development and deployment of autonomous AI systems.
 
 Unlike traditional chatbots, this tool allows developers to orchestrate specialized teams of agents that can plan, reason, and execute complex tasks through a declarative YAML configuration.
 
-The curated list of links and resources in this page highlight its integration with the Model Context Protocol (MCP), which grants agents secure access to external tools, databases like Couchbase, and local filesystems. Users can run models from various providers, including OpenAI and Anthropic, or utilize the Docker Model Runner for local-first execution. The framework also supports agent distribution, allowing configurations to be shared and versioned as OCI artifacts via Docker Hub. Ultimately, cagent aims to provide a standardized, “container-like” experience for the burgeoning era of agentic AI.
+The curated list of links and resources in this page highlight its integration with the Model Context Protocol (MCP), which grants agents secure access to external tools, databases like Couchbase, and local filesystems. Users can run models from various providers, including OpenAI and Anthropic, or utilize the Docker Model Runner for local-first execution. The framework also supports agent distribution, allowing configurations to be shared and versioned as OCI artifacts via Docker Hub. Ultimately, Docker Agent aims to provide a standardized, “container-like” experience for the burgeoning era of agentic AI.
 
 ## Table of Contents
 
 1. [Join our Community](#-join-our-community)
 1. [Official Resources](#-official-resources)
-1. [cagent + MCP](#-cagent--mcp)
-1. [cagent + Docker Model Runner](#-cagent--docker-model-runner)
-1. [cagent + IDE (ACP)](#-cagent--ide-acp)
-1. [cagent + RAG](#-cagent--rag)
+1. [Docker Agent + MCP](#-docker-agent--mcp)
+1. [Docker Agent + Docker Model Runner](#-docker-agent--docker-model-runner)
+1. [Docker Agent + IDE (ACP)](#-docker-agent--ide-acp)
+1. [Docker Agent + RAG](#-docker-agent--rag)
 1. [General Resources](#-general-resources)
 1. [GitHub Sample Projects](#-github-sample-projects)
 1. [Featured Videos](#-featured-videos)
@@ -32,7 +34,7 @@ The curated list of links and resources in this page highlight its integration w
 
 - Join 17K+ DevOps Engineers via [Community Slack](https://launchpass.com/collabnix)
 - Join our [Discord Server](https://discord.gg/QEkCXAXYSe)
-- Fork, Contribute & Share via [cagent GitHub Repository](https://github.com/collabnix/awesome-docker-cagent)
+- Fork, Contribute & Share via [Awesome Docker Agent GitHub Repository](https://github.com/collabnix/awesome-docker-cagent)
 - Follow us on Twitter [![Twitter URL](https://img.shields.io/twitter/url/https/twitter.com/fold_left.svg?style=social&label=Follow%20%40collabnix)](https://twitter.com/collabnix)
 
 -----
@@ -41,15 +43,15 @@ The curated list of links and resources in this page highlight its integration w
 
 |Resource                                                                                    |Description                              |
 |--------------------------------------------------------------------------------------------|-----------------------------------------|
-|[Docker cagent Docs](https://docs.docker.com/ai/cagent/)                                    |Official Docker documentation for cagent |
-|[cagent GitHub Repository](https://github.com/docker/cagent)                                |Source code, examples, and issue tracking|
-|[cagent Configuration Reference](https://docs.docker.com/ai/cagent/reference/configuration/)|YAML configuration options               |
-|[cagent Tools Reference](https://docs.docker.com/ai/cagent/reference/tools/)                |Built-in and MCP tool integration        |
-|[Building a Coding Agent Tutorial](https://docs.docker.com/ai/cagent/tutorial/)             |Official step-by-step tutorial           |
+|[Docker Agent Docs](https://docs.docker.com/ai/docker-agent/)                               |Official Docker documentation            |
+|[Docker Agent GitHub Repository](https://github.com/docker/docker-agent)                    |Source code, examples, and issue tracking|
+|[Configuration Reference](https://docs.docker.com/ai/docker-agent/configuration/overview/)  |YAML configuration options               |
+|[Tools Reference](https://docs.docker.com/ai/docker-agent/configuration/tools/)             |Built-in and MCP tool integration        |
+|[Quickstart](https://docs.docker.com/ai/docker-agent/getting-started/quickstart/)           |Official step-by-step first agent        |
 
 -----
 
-## 🔌 cagent + MCP
+## 🔌 Docker Agent + MCP
 
 *Model Context Protocol (MCP) integration enables agents to use external tools and services via containerized MCP servers.*
 
@@ -66,7 +68,7 @@ The curated list of links and resources in this page highlight its integration w
 
 |Resource                                                                                 |Description                               |
 |-----------------------------------------------------------------------------------------|------------------------------------------|
-|[MCP Toolsets Reference](https://docs.docker.com/ai/cagent/reference/tools/#mcp-toolsets)|Official MCP configuration docs for cagent|
+|[MCP Tool Reference](https://docs.docker.com/ai/docker-agent/tools/mcp/)                 |Official MCP configuration docs           |
 
 ### Example Configurations
 
@@ -92,7 +94,7 @@ agents:
 
 -----
 
-## 🖥️ cagent + Docker Model Runner
+## 🖥️ Docker Agent + Docker Model Runner
 
 *Run AI models locally without API keys using Docker Model Runner (DMR) for privacy-first, cost-effective inference.*
 
@@ -107,8 +109,7 @@ agents:
 
 |Resource                                                                                       |Description                           |
 |-----------------------------------------------------------------------------------------------|--------------------------------------|
-|[Local Models with cagent](https://docs.docker.com/ai/cagent/local-models/)                    |Official DMR + cagent integration docs|
-|[DigitalOcean cagent + DMR](https://docs.digitalocean.com/products/marketplace/catalog/cagent/)|Deploy cagent with DMR on DigitalOcean|
+|[Docker Model Runner provider](https://docs.docker.com/ai/docker-agent/providers/dmr/)         |Official DMR + Docker Agent docs      |
 
 ### Example Configurations
 
@@ -139,15 +140,15 @@ agents:
 
 - **No API keys required** - Run models completely locally
 - **OpenAI-compatible API** - Easy integration with existing tools
-- **Automatic model pulling** - cagent prompts to download models on first use
+- **Automatic model pulling** - Docker Agent prompts to download models on first use
 - **Privacy-first** - Your data never leaves your machine
 - **Multiple engines** - llama.cpp, vLLM, Diffusers support
 
 -----
 
-## 💻 cagent + IDE (ACP)
+## 💻 Docker Agent + IDE (ACP)
 
-*Agent Client Protocol (ACP) enables cagent agents to run directly in your IDE with file operations through the editor.*
+*Agent Client Protocol (ACP) enables Docker Agent agents to run directly in your IDE with file operations through the editor.*
 
 ### Blogs & Articles
 
@@ -156,14 +157,14 @@ agents:
 |[Cagent Comes to Docker Desktop with IDE Support through ACP](https://www.docker.com/blog/cagent-comes-to-docker-desktop-with-built-in-ide-support-through-acp/)|Docker Blog|ACP launch announcement for cagent|
 |[Docker, JetBrains, and Zed: Building a Common Language](https://www.docker.com/blog/docker-jetbrains-and-zed-building-a-common-language-for-agents-and-ides/)  |Docker Blog|ACP ecosystem expansion           |
 |[Zed ACP Progress Report](https://zed.dev/blog/acp-progress-report)                                                                                             |Zed Blog   |Community-driven ACP adoption     |
-|[Intro to ACP: The Standard for AI Agent-Editor Integration](https://block.github.io/goose/blog/2025/10/24/intro-to-agent-client-protocol-acp/)                 |Goose Blog |ACP overview and setup            |
+|[Intro to ACP: The Standard for AI Agent-Editor Integration](https://goose-docs.ai/blog/2025/10/24/intro-to-agent-client-protocol-acp/)                 |Goose Blog |ACP overview and setup            |
 |[Zed debuts ACP to connect AI coding agents](https://tessl.io/blog/zed-debuts-agent-client-protocol-to-connect-ai-coding-agents-to-any-editor/)                 |Tessl.io   |ACP ecosystem analysis            |
 
 ### Documentation
 
 |Resource                                                                     |Description                           |
 |-----------------------------------------------------------------------------|--------------------------------------|
-|[cagent ACP Integration](https://docs.docker.com/ai/cagent/integrations/acp/)|Official ACP setup for Zed, Neovim    |
+|[Docker Agent ACP](https://docs.docker.com/ai/docker-agent/features/acp/)    |Official `docker agent serve acp` docs|
 |[Zed ACP Documentation](https://zed.dev/docs/ai/external-agents)             |External agents in Zed                |
 |[Agent Client Protocol](https://zed.dev/acp)                                 |ACP specification and supported agents|
 
@@ -182,9 +183,9 @@ agents:
 // ~/.config/zed/settings.json
 {
   "agent_servers": {
-    "my-cagent-agent": {
-      "command": "cagent",
-      "args": ["acp", "./agent.yaml"]
+    "my-docker-agent": {
+      "command": "docker",
+      "args": ["agent", "serve", "acp", "./agent.yaml"]
     }
   }
 }
@@ -199,7 +200,7 @@ require("codecompanion").setup({
       cagent = function()
         return require("codecompanion.adapters").extend("cagent", {
           commands = {
-            default = { "cagent", "acp", "agent.yml" },
+            default = { "docker", "agent", "serve", "acp", "agent.yml" },
           },
         })
       end,
@@ -219,11 +220,11 @@ require("codecompanion").setup({
 
 |Plugin         |IDE   |Description                                                        |Repository                                                                       |
 |---------------|------|-------------------------------------------------------------------|---------------------------------------------------------------------------------|
-|**nvim-cagent**|Neovim|ACP adapter for CodeCompanion.nvim enabling integration with cagent|[slimslenderslacks/nvim-cagent](https://github.com/slimslenderslacks/nvim-cagent)|
+|**nvim-cagent**|Neovim|ACP adapter for CodeCompanion.nvim enabling integration with Docker Agent|[slimslenderslacks/nvim-cagent](https://github.com/slimslenderslacks/nvim-cagent)|
 
 -----
 
-## 🔍 cagent + RAG
+## 🔍 Docker Agent + RAG
 
 *Retrieval-Augmented Generation (RAG) enables agents to access your documents with multiple retrieval strategies.*
 
@@ -231,8 +232,8 @@ require("codecompanion").setup({
 
 |Resource                                                                                       |Description                           |
 |-----------------------------------------------------------------------------------------------|--------------------------------------|
-|[cagent RAG Configuration](https://github.com/docker/cagent#rag-retrieval-augmented-generation)|Official RAG setup in USAGE.md        |
-|[Local Models with RAG](https://docs.docker.com/ai/cagent/local-models/)                       |Using DMR for embeddings and reranking|
+|[RAG Tool Reference](https://docs.docker.com/ai/docker-agent/tools/rag/)                       |Official RAG setup and strategies     |
+|[Local Models with RAG](https://docs.docker.com/ai/docker-agent/providers/dmr/)                |Using DMR for embeddings and reranking|
 
 ### Supported Strategies
 
@@ -240,24 +241,20 @@ require("codecompanion").setup({
 |-----------------------|-----------------------------|--------------------------|
 |**BM25**               |Keyword-based retrieval      |Fast, no embeddings needed|
 |**chunked-embeddings** |Semantic search with chunking|Best for large documents  |
-|**semantic-embeddings**|Full document embeddings     |Small knowledge bases     |
+|**semantic-embeddings**|LLM summary of each chunk    |Code search               |
 |**Hybrid**             |Combine multiple strategies  |Production use            |
 
 ### Example Configurations
 
 ```yaml
 # Basic RAG with OpenAI embeddings
-models:
-  embedder:
-    provider: openai
-    model: text-embedding-3-small
-
 rag:
   my_knowledge_base:
     docs: [./documents, ./pdfs]
     strategies:
       - type: chunked-embeddings
-        model: embedder
+        embedding_model: openai/text-embedding-3-small
+        vector_dimensions: 1536
         threshold: 0.5
         chunking:
           size: 1000
@@ -270,6 +267,9 @@ agents:
     model: openai/gpt-4o
     instruction: |
       You are an assistant with access to an internal knowledge base.
+    toolsets:
+      - type: rag
+        ref: my_knowledge_base
 ```
 
 ```yaml
@@ -280,7 +280,7 @@ rag:
     strategies:
       - type: chunked-embeddings
         embedding_model: dmr/ai/embeddinggemma
-    database: ./code.db
+        database: ./code.db
 ```
 
 ```yaml
@@ -290,7 +290,8 @@ rag:
     docs: [./documents]
     strategies:
       - type: chunked-embeddings
-        model: openai/text-embedding-3-small
+        embedding_model: openai/text-embedding-3-small
+        vector_dimensions: 1536
         limit: 20  # Retrieve more candidates
     results:
       reranking:
@@ -304,6 +305,7 @@ rag:
 ### Key Features
 
 - **Pluggable strategies** - BM25, chunked-embeddings, semantic-embeddings
+- **Agent access** - Reference a knowledge base from an agent with a `type: rag` toolset
 - **Hybrid retrieval** - Combine multiple strategies with result fusion
 - **Reranking support** - DMR native /rerank or LLM-based
 - **Local embeddings** - Use DMR for privacy-first RAG
@@ -345,12 +347,12 @@ rag:
 
 |Project                                                                                                                   |Description                             |
 |--------------------------------------------------------------------------------------------------------------------------|----------------------------------------|
-|[cagent Examples Directory](https://github.com/docker/cagent/tree/main/examples)                                          |Official example agents from Docker     |
-|[Podcast Generator (GitHub Models)](https://github.com/docker/cagent/blob/main/examples/podcastgenerator_githubmodel.yaml)|Multi-agent podcast generation          |
-|[Golang Developer Agent](https://github.com/docker/cagent/blob/main/examples/golang_developer.yaml)                       |The agent Docker uses to develop cagent |
-|[DMR Example](https://github.com/docker/cagent/blob/main/examples/dmr.yaml)                                               |Local model with Docker Model Runner    |
-|[Pirate Agent](https://github.com/docker/cagent/blob/main/examples/pirate.yaml)                                           |Fun personality agent                   |
-|[cagent GitHub Action](https://github.com/docker/cagent-action)                                                           |Run cagent AI agents in GitHub workflows|
+|[Docker Agent Examples Directory](https://github.com/docker/docker-agent/tree/main/examples)                              |Official example agents from Docker     |
+|[Podcast Generator (GitHub Models)](https://github.com/docker/docker-agent/blob/main/examples/podcastgenerator_githubmodel.yaml)|Multi-agent podcast generation          |
+|[Golang Developer Agent](https://github.com/docker/docker-agent/blob/main/golang_developer.yaml)                          |The agent Docker uses to develop itself |
+|[DMR Example](https://github.com/docker/docker-agent/blob/main/examples/dmr.yaml)                                         |Local model with Docker Model Runner    |
+|[Pirate Agent](https://github.com/docker/docker-agent/blob/main/examples/pirate.yaml)                                     |Fun personality agent                   |
+|[Docker Agent GitHub Action](https://github.com/docker/docker-agent-action)                                               |Run Docker Agent in GitHub workflows    |
 
 ### Community Projects
 
@@ -360,11 +362,8 @@ rag:
 |[GitHub Todo Agent](https://hub.docker.com/r/olegselajev241/github-todo)                    |Task tracking with GitHub Issues                                                                                            |Oleg Šelajev    |
 |[Research Agent](https://hub.docker.com/r/ajeetraina777/researchagent)                      |Web research with DuckDuckGo                                                                                                |Ajeet Raina     |
 |[Docktor](https://github.com/hwclass/docktor)                                               |AI-native autoscaler for Docker Compose built with cagent + MCP + Model Runner                                              |hwclass         |
-|[Narwhal](https://github.com/jalonsogo/Narwhal)                                             |Visual flow editor for creating and orchestrating multi-agent AI workflows                                                  |jalonsogo       |
 |[cagent-blogposter](https://github.com/mfranzon/cagent-blogposter)                          |AI agents for ghostwriting using Docker cagent                                                                              |mfranzon        |
 |[cagent-compose](https://github.com/bjornhovd/cagent-compose)                               |Multi-agent AI system for meal planning, recipes, and wine pairing with MCP                                                 |bjornhovd       |
-|[cagent-comedy-central](https://github.com/artofthepossible/cagent-comedy-central)          |Launchpad for experimenting with multi-agent AI workflows                                                                   |artofthepossible|
-|[nerdy-night-live](https://github.com/artofthepossible/nerdy-night-live)                    |Multi-agent AI playground where agents collaborate and delegate                                                             |artofthepossible|
 |[hackernews-sentiment-analysis](https://github.com/ajeetraina/hackernews-sentiment-analysis)|Sentiment analysis of Docker discussions from Hacker News using MCP                                                         |Ajeet Raina     |
 |[bioCurator](https://github.com/sunitj/bioCurator)                                          |Memory-augmented multi-agent system for scientific literature curation                                                      |sunitj          |
 |[simple-alfresco-agent-mesh](https://github.com/aborroy/simple-alfresco-agent-mesh)         |Alfresco MCP Server that routes prompts to specialized MCP servers                                                          |aborroy         |
@@ -374,16 +373,13 @@ rag:
 |[cagent-product-catalog](https://github.com/ajeetraina/cagent-product-catalog)              |Multi-agent catalog service implementation with specialized agents for vendor intake, market research, and customer matching|Ajeet Raina     |
 |[docker-cagent-playground](https://github.com/tubone24/docker-cagent-playground)            |Web-based chat UI for interacting with cagent agents                                                                        |tubone24        |
 |[Cagent](https://github.com/kashyaprpuranik/Cagent)                                         |Secure devbox to run AI workload with network allowlists and API proxies                                                    |kashyaprpuranik |
-|[Extractor-desktop-app](https://github.com/alchimie-di-circe/Extractor-desktop-app)         |Electron+Svelte+Cagent brand asset management app                                                                           |alchimie-di-circe|
-|[go-mehrhof](https://github.com/valksor/go-mehrhof)                                         |Structured creation environment with cagent workflow integration                                                            |valksor         |
 |[labspace-cagent](https://github.com/ajeetraina/labspace-cagent)                            |Labspace for Docker cagent workshops and learning                                                                           |Ajeet Raina     |
 |[vscode-acp-provider](https://github.com/gayanper/vscode-acp-provider)                      |VS Code ACP client extension for cagent integration                                                                         |gayanper        |
 |[klawdOS](https://github.com/ericcurtin/klawdOS)                                            |AI-native KDE-based OS with Docker Model Runner and cagent integration                                                      |ericcurtin      |
 |[cagent-rag-demo](https://github.com/ajeetraina/cagent-rag-demo)                            |RAG (Retrieval-Augmented Generation) demo with cagent configurations                                                        |Ajeet Raina     |
 |[docker-cagent-antakshari](https://github.com/ajeetraina/docker-cagent-antakshari)          |Social music network powered by AI agents - SoundCloud meets Antakshari with cagent                                         |Ajeet Raina     |
 |[cagent-workshop](https://github.com/rumpl/cagent-workshop)                                 |Step-by-step workshop materials for learning cagent                                                                         |rumpl           |
-|[dockersamples-labspace-cagent](https://github.com/dockersamples/labspace-cagent)           |Official Docker samples labspace for hands-on cagent learning                                                               |dockersamples   |
-|[cagent-secure-sandbox](https://github.com/noperator/cagent)                                |Secure agent sandbox - locks down network and filesystem for safe AI exploration                                            |noperator       |
+|[labspace-docker-agent](https://github.com/dockersamples/labspace-docker-agent)             |Official Docker samples labspace for hands-on Docker Agent learning                                                         |dockersamples   |
 
 -----
 
@@ -408,13 +404,13 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ### Contribution Ideas
 
 - Add new blogs, tutorials, or videos
-- Share your cagent agent configurations
+- Share your Docker Agent configurations
 - Create tutorials for specific use cases
 - Translate resources to other languages
 
 ### Automated Tool Discovery
 
-We provide a **GitHub scanner tool** to help discover new cagent resources automatically:
+We provide a **GitHub scanner tool** to help discover new Docker Agent resources automatically:
 
 ```bash
 # Install dependencies
@@ -433,22 +429,22 @@ python3 scan_github_tools.py
 The scanner will:
 
 - Search GitHub for new cagent tools and projects
-- **Search for blog posts and articles about cagent**
+- **Search for blog posts and articles about Docker Agent**
 - Filter by quality (stars, recent activity, meaningful content)
 - Automatically categorize findings (blogs, MCP servers, sample projects, etc.)
 - Deduplicate against existing entries
 - Generate formatted markdown ready to add to this README
 
-See <SCANNER_USAGE.md> for detailed documentation and <EXAMPLE_OUTPUT.md> for sample output.
+See [SCANNER_USAGE.md](SCANNER_USAGE.md) for detailed documentation and [EXAMPLE_OUTPUT.md](EXAMPLE_OUTPUT.md) for sample output.
 
 -----
 
 ## 📜 License
 
-This project is licensed under the MIT License - see the <LICENSE> file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 -----
 
 ⭐ **Star this repo** if you find it helpful!
 
-📢 **Share** with your network to help others discover cagent resources!
+📢 **Share** with your network to help others discover Docker Agent resources!
