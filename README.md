@@ -384,6 +384,7 @@ rag:
 |[cagent-workshop](https://github.com/rumpl/cagent-workshop)                                 |Step-by-step workshop materials for learning cagent                                                                         |rumpl           |
 |[dockersamples-labspace-cagent](https://github.com/dockersamples/labspace-cagent)           |Official Docker samples labspace for hands-on cagent learning                                                               |dockersamples   |
 |[cagent-secure-sandbox](https://github.com/noperator/cagent)                                |Secure agent sandbox - locks down network and filesystem for safe AI exploration                                            |noperator       |
+|[agent-chat](https://github.com/la-fabrique/agent-chat)                                    |Self-hosted, open-source chat for every company AI agent over AG-UI, with a cagent demo agent                               |la-fabrique     |
 
 -----
 
